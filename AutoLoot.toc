@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: AutoLoot
+## Notes: AutoLoot master loot options for WoW 3.3.5a
+## Version: 1.7.1
+## SavedVariables: AutoLootDB
+Core.lua
+Options.lua
+Minimap.lua
